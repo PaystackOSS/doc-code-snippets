@@ -1,8 +1,8 @@
 import com.google.gson.annotations.SerializedName
 
 data class ParametersResponse(
-  @SerializedName("terminal_id")
+  @SerializedName("terminalId")
   val terminalId: String,
-  @SerializedName("serial_number")
+  @SerializedName("serialNumber")
   val serialNumber: String
 )
