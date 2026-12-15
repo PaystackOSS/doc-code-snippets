@@ -1,0 +1,10 @@
+{
+  "status": "auth",
+  "message": "Authentication required",
+  "data": {
+    "auth": "3DS",
+    "redirectUrl": "https://standard.paystack.co/charge/auth/...",
+    "reference": "TRANSACTION_REFERENCE",
+    "transaction": "1234567890"
+  }
+}
