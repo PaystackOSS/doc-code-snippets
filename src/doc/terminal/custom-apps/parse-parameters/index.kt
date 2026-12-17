@@ -16,9 +16,9 @@ private fun intentResultCallback(): ActivityResultCallback<ActivityResult> {
         PaystackIntentResponse::class.java
       )
       terminalResponse = paystackIntentResponse.intentResponse
-      val parameters: ParameterResponse = gson.fromJson(
+      val parameters: ParametersResponse = gson.fromJson(
         terminalResponse.data,
-        ParameterResponse::class.java
+        ParametersResponse::class.java
       )
       Toast.makeText(
         applicationContext,

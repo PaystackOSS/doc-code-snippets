@@ -18,9 +18,9 @@ private ActivityResultCallback<ActivityResult> intentResultCallback () {
         PaystackIntentResponse.class
       );
       terminalResponse = paystackIntentResponse.getIntentResponse();
-      ParameterResponse parameters = gson.fromJson(
+      ParametersResponse parameters = gson.fromJson(
         terminalResponse.getData(),
-        ParameterResponse.class
+        ParametersResponse.class
       );
 
       Toast.makeText(
